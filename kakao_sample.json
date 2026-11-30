@@ -1,0 +1,1022 @@
+{
+ "status": "OK",
+ "properties": {
+  "total": 13,
+  "bus": 10,
+  "subway": 1,
+  "busAndSubway": 2,
+  "landingURL": "https://map.kakao.com/link/by/traffic/%EC%B6%9C%EB%B0%9C,37.511626,127.086314/%EB%8F%84%EC%B0%A9,37.540408,127.069203"
+ },
+ "routes": [
+  {
+   "properties": {
+    "type": "SUBWAY",
+    "totalDistance": 6500,
+    "totalTime": 630,
+    "transfers": 0,
+    "fare": {
+     "value": 1550
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "2호선 (잠실새내 > 건대입구)",
+      "type": "SUBWAY",
+      "distance": 6500,
+      "time": 630,
+      "stops": [
+       {
+        "name": "잠실새내"
+       },
+       {
+        "name": "잠실(송파구청)"
+       },
+       {
+        "name": "잠실나루"
+       },
+       {
+        "name": "강변(동서울터미널)"
+       },
+       {
+        "name": "구의(광진구청)"
+       },
+       {
+        "name": "건대입구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2호선",
+        "type": "일반"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6770,
+    "totalTime": 2142,
+    "transfers": 0,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 3217 (잠실엘스아파트앞 > 건대입구역6번출구)",
+      "type": "BUS",
+      "distance": 6298,
+      "time": 1718,
+      "stops": [
+       {
+        "name": "잠실엘스아파트앞"
+       },
+       {
+        "name": "종합운동장사거리"
+       },
+       {
+        "name": "잠실종합운동장"
+       },
+       {
+        "name": "강남경찰서.강남운전면허시험장"
+       },
+       {
+        "name": "삼성역7번출구"
+       },
+       {
+        "name": "봉은사역3번출구.삼성1파출소"
+       },
+       {
+        "name": "청담역.경기고교"
+       },
+       {
+        "name": "우리은행청담지점.청담삼익아파트"
+       },
+       {
+        "name": "영동대교남단.청담자이아파트"
+       },
+       {
+        "name": "영동대교북단"
+       },
+       {
+        "name": "영동교골목시장"
+       },
+       {
+        "name": "건대입구역6번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "3217",
+        "type": "지선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6693,
+    "totalTime": 2056,
+    "transfers": 1,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 2415 (잠실새내역4번출구 > 자양하늘채베르아파트앞)",
+      "type": "BUS",
+      "distance": 4064,
+      "time": 813,
+      "stops": [
+       {
+        "name": "잠실새내역4번출구"
+       },
+       {
+        "name": "잠실트리지움아파트앞"
+       },
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "잠실대교전망쉼터"
+       },
+       {
+        "name": "자양하늘채베르아파트앞"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2415",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "마을 광진05 (자양하늘채베르아파트앞 > 건대로데오거리입구)",
+      "type": "BUS",
+      "distance": 2189,
+      "time": 797,
+      "stops": [
+       {
+        "name": "자양하늘채베르아파트앞"
+       },
+       {
+        "name": "성자초등학교앞"
+       },
+       {
+        "name": "자양동우체국.중앙농협"
+       },
+       {
+        "name": "배건태한의원.로엘동물병원"
+       },
+       {
+        "name": "자양미소약국.자양골목시장"
+       },
+       {
+        "name": "자양중학교앞"
+       },
+       {
+        "name": "자양1파출소앞"
+       },
+       {
+        "name": "건국대학교앞"
+       },
+       {
+        "name": "건대로데오거리입구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "광진05",
+        "type": "마을"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS_AND_SUBWAY",
+    "totalDistance": 7120,
+    "totalTime": 2197,
+    "transfers": 1,
+    "fare": {
+     "value": 1550
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "간선 301외 2대 (잠실엘스아파트앞 > 청담역.경기고교)",
+      "type": "BUS",
+      "distance": 3362,
+      "time": 1089,
+      "stops": [
+       {
+        "name": "잠실엘스아파트앞"
+       },
+       {
+        "name": "종합운동장사거리"
+       },
+       {
+        "name": "잠실종합운동장"
+       },
+       {
+        "name": "강남경찰서.강남운전면허시험장"
+       },
+       {
+        "name": "삼성역7번출구"
+       },
+       {
+        "name": "봉은사역3번출구.삼성1파출소"
+       },
+       {
+        "name": "청담역.경기고교"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "301",
+        "type": "간선"
+       },
+       {
+        "name": "2415",
+        "type": "지선"
+       },
+       {
+        "name": "3414",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "청담청담역까지 도보로 이동 (12번 출구)",
+      "type": "WALKING",
+      "distance": 234,
+      "time": 287,
+      "stops": [
+       {
+        "name": "청담역.경기고교"
+       },
+       {
+        "name": "청담"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "7호선 (청담 > 건대입구)",
+      "type": "SUBWAY",
+      "distance": 3000,
+      "time": 290,
+      "stops": [
+       {
+        "name": "청담"
+       },
+       {
+        "name": "자양(뚝섬한강공원)"
+       },
+       {
+        "name": "건대입구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "7호선",
+        "type": "일반"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6538,
+    "totalTime": 2243,
+    "transfers": 1,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 2415 (잠실새내역4번출구 > 자양미소약국.자양골목시장)",
+      "type": "BUS",
+      "distance": 4763,
+      "time": 1123,
+      "stops": [
+       {
+        "name": "잠실새내역4번출구"
+       },
+       {
+        "name": "잠실트리지움아파트앞"
+       },
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "잠실대교전망쉼터"
+       },
+       {
+        "name": "자양하늘채베르아파트앞"
+       },
+       {
+        "name": "자양동우체국.중앙농협"
+       },
+       {
+        "name": "자양미소약국.자양골목시장"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2415",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "제일은행사거리제일은행사거리정류장까지 도보로 이동",
+      "type": "WALKING",
+      "distance": 257,
+      "time": 258,
+      "stops": [
+       {
+        "name": "자양미소약국.자양골목시장"
+       },
+       {
+        "name": "제일은행사거리"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "마을 광진05외 1대 (제일은행사거리 > 광진문화예술회관)",
+      "type": "BUS",
+      "distance": 1016,
+      "time": 331,
+      "stops": [
+       {
+        "name": "제일은행사거리"
+       },
+       {
+        "name": "자양우성아파트앞"
+       },
+       {
+        "name": "자양고교앞"
+       },
+       {
+        "name": "신양초등학교앞"
+       },
+       {
+        "name": "뚝도변전소앞"
+       },
+       {
+        "name": "광진문화예술회관"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "광진05",
+        "type": "마을"
+       },
+       {
+        "name": "2222",
+        "type": "지선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6285,
+    "totalTime": 1681,
+    "transfers": 1,
+    "fare": {
+     "min": 2500,
+     "max": 3200
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 2415외 7대 (잠실새내역4번출구 > 잠실역7번출구)",
+      "type": "BUS",
+      "distance": 1623,
+      "time": 499,
+      "stops": [
+       {
+        "name": "잠실새내역4번출구"
+       },
+       {
+        "name": "잠실트리지움아파트앞"
+       },
+       {
+        "name": "잠실역7번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2415",
+        "type": "지선"
+       },
+       {
+        "name": "3412",
+        "type": "지선"
+       },
+       {
+        "name": "342",
+        "type": "간선"
+       },
+       {
+        "name": "9303",
+        "type": "직행"
+       },
+       {
+        "name": "2000",
+        "type": "직행"
+       },
+       {
+        "name": "1700",
+        "type": "직행"
+       },
+       {
+        "name": "2000-1",
+        "type": "직행"
+       },
+       {
+        "name": "7007",
+        "type": "직행"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "간선 N73(심야) (잠실역7번출구 > 건대입구역1번출구)",
+      "type": "BUS",
+      "distance": 4343,
+      "time": 856,
+      "stops": [
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "자양동잠실대교북단"
+       },
+       {
+        "name": "동서울우편집중국앞"
+       },
+       {
+        "name": "자양사거리"
+       },
+       {
+        "name": "자양초등학교"
+       },
+       {
+        "name": "건국대학교앞"
+       },
+       {
+        "name": "건대입구역1번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "N73(심야)",
+        "type": "간선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6770,
+    "totalTime": 2142,
+    "transfers": 1,
+    "fare": {
+     "value": 2500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "간선 301외 6대 (잠실엘스아파트앞 > 삼성역7번출구)",
+      "type": "BUS",
+      "distance": 2264,
+      "time": 666,
+      "stops": [
+       {
+        "name": "잠실엘스아파트앞"
+       },
+       {
+        "name": "종합운동장사거리"
+       },
+       {
+        "name": "잠실종합운동장"
+       },
+       {
+        "name": "강남경찰서.강남운전면허시험장"
+       },
+       {
+        "name": "삼성역7번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "301",
+        "type": "간선"
+       },
+       {
+        "name": "342",
+        "type": "간선"
+       },
+       {
+        "name": "345",
+        "type": "간선"
+       },
+       {
+        "name": "2415",
+        "type": "지선"
+       },
+       {
+        "name": "3217",
+        "type": "지선"
+       },
+       {
+        "name": "3414",
+        "type": "지선"
+       },
+       {
+        "name": "3412",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "간선 N61(심야) (삼성역7번출구 > 건대입구역6번출구)",
+      "type": "BUS",
+      "distance": 4034,
+      "time": 1052,
+      "stops": [
+       {
+        "name": "삼성역7번출구"
+       },
+       {
+        "name": "봉은사역3번출구.삼성1파출소"
+       },
+       {
+        "name": "청담역.경기고교"
+       },
+       {
+        "name": "우리은행청담지점.청담삼익아파트"
+       },
+       {
+        "name": "영동대교남단.청담자이아파트"
+       },
+       {
+        "name": "영동대교북단"
+       },
+       {
+        "name": "영동교골목시장"
+       },
+       {
+        "name": "건대입구역6번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "N61(심야)",
+        "type": "간선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6935,
+    "totalTime": 1921,
+    "transfers": 1,
+    "fare": {
+     "value": 2500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 4318 (잠실새내역4번출구 > 잠실역7번출구)",
+      "type": "BUS",
+      "distance": 2273,
+      "time": 739,
+      "stops": [
+       {
+        "name": "잠실새내역4번출구"
+       },
+       {
+        "name": "새마을시장"
+       },
+       {
+        "name": "잠실학원사거리.잠실트리지움남문"
+       },
+       {
+        "name": "영동일고.레이크팰리스앞"
+       },
+       {
+        "name": "갤러리아팰리스"
+       },
+       {
+        "name": "잠실역7번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "4318",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "간선 N73(심야) (잠실역7번출구 > 건대입구역1번출구)",
+      "type": "BUS",
+      "distance": 4343,
+      "time": 856,
+      "stops": [
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "자양동잠실대교북단"
+       },
+       {
+        "name": "동서울우편집중국앞"
+       },
+       {
+        "name": "자양사거리"
+       },
+       {
+        "name": "자양초등학교"
+       },
+       {
+        "name": "건국대학교앞"
+       },
+       {
+        "name": "건대입구역1번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "N73(심야)",
+        "type": "간선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS_AND_SUBWAY",
+    "totalDistance": 8818,
+    "totalTime": 2606,
+    "transfers": 1,
+    "fare": {
+     "value": 1550
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 4318 (잠실새내역2번출구 > 청담역.경기고교)",
+      "type": "BUS",
+      "distance": 4964,
+      "time": 1438,
+      "stops": [
+       {
+        "name": "잠실새내역2번출구"
+       },
+       {
+        "name": "잠실엘스아파트앞"
+       },
+       {
+        "name": "아시아선수촌아파트"
+       },
+       {
+        "name": "아주중학교"
+       },
+       {
+        "name": "대치유수지체육공원"
+       },
+       {
+        "name": "새마을운동중앙회"
+       },
+       {
+        "name": "총회회관.휘문고입구"
+       },
+       {
+        "name": "삼성역2번출구"
+       },
+       {
+        "name": "삼성역7번출구"
+       },
+       {
+        "name": "봉은사역3번출구.삼성1파출소"
+       },
+       {
+        "name": "청담역.경기고교"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "4318",
+        "type": "지선"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "청담청담역까지 도보로 이동 (1번 출구)",
+      "type": "WALKING",
+      "distance": 439,
+      "time": 450,
+      "stops": [
+       {
+        "name": "청담역.경기고교"
+       },
+       {
+        "name": "청담"
+       }
+      ]
+     }
+    },
+    {
+     "properties": {
+      "guidance": "7호선 (청담 > 건대입구)",
+      "type": "SUBWAY",
+      "distance": 3000,
+      "time": 290,
+      "stops": [
+       {
+        "name": "청담"
+       },
+       {
+        "name": "자양(뚝섬한강공원)"
+       },
+       {
+        "name": "건대입구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "7호선",
+        "type": "일반"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6369,
+    "totalTime": 2721,
+    "transfers": 0,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 2415 (잠실새내역4번출구 > 자양미소약국.자양골목시장)",
+      "type": "BUS",
+      "distance": 4763,
+      "time": 1123,
+      "stops": [
+       {
+        "name": "잠실새내역4번출구"
+       },
+       {
+        "name": "잠실트리지움아파트앞"
+       },
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "잠실대교전망쉼터"
+       },
+       {
+        "name": "자양하늘채베르아파트앞"
+       },
+       {
+        "name": "자양동우체국.중앙농협"
+       },
+       {
+        "name": "자양미소약국.자양골목시장"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2415",
+        "type": "지선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 5920,
+    "totalTime": 2334,
+    "transfers": 0,
+    "fare": {
+     "value": 2500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "간선 N73(심야) (잠실역7번출구 > 건대입구역1번출구)",
+      "type": "BUS",
+      "distance": 4343,
+      "time": 856,
+      "stops": [
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "자양동잠실대교북단"
+       },
+       {
+        "name": "동서울우편집중국앞"
+       },
+       {
+        "name": "자양사거리"
+       },
+       {
+        "name": "자양초등학교"
+       },
+       {
+        "name": "건국대학교앞"
+       },
+       {
+        "name": "건대입구역1번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "N73(심야)",
+        "type": "간선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 6211,
+    "totalTime": 3029,
+    "transfers": 0,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 2412 (잠실역.잠실대교남단 > 노룬산골목시장)",
+      "type": "BUS",
+      "distance": 3986,
+      "time": 966,
+      "stops": [
+       {
+        "name": "잠실역.잠실대교남단"
+       },
+       {
+        "name": "잠실대교전망쉼터"
+       },
+       {
+        "name": "자양하늘채베르아파트앞"
+       },
+       {
+        "name": "자양동우체국.중앙농협"
+       },
+       {
+        "name": "자양미소약국.자양골목시장"
+       },
+       {
+        "name": "자양우성아파트앞"
+       },
+       {
+        "name": "자양고교앞"
+       },
+       {
+        "name": "노룬산골목시장"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "2412",
+        "type": "지선"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 7437,
+    "totalTime": 3410,
+    "transfers": 0,
+    "fare": {
+     "value": 1500
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "guidance": "지선 3216 (잠실역7번출구 > 어린이대공원역2번출구)",
+      "type": "BUS",
+      "distance": 4815,
+      "time": 1006,
+      "stops": [
+       {
+        "name": "잠실역7번출구"
+       },
+       {
+        "name": "잠실대교전망쉼터"
+       },
+       {
+        "name": "자양동잠실대교북단"
+       },
+       {
+        "name": "동서울우편집중국앞"
+       },
+       {
+        "name": "NH농협은행자양로지점"
+       },
+       {
+        "name": "광진경찰서"
+       },
+       {
+        "name": "구의사거리.광진소방서앞"
+       },
+       {
+        "name": "어린이회관.광진그랜드파크아파트"
+       },
+       {
+        "name": "어린이대공원역2번출구"
+       }
+      ],
+      "vehicles": [
+       {
+        "name": "3216",
+        "type": "지선"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
